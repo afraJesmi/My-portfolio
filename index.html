@@ -2,27 +2,34 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Afra Jesmi | Portfolio</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
   <link rel="stylesheet" href="style.css" />
   <script src="script.js" defer></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 </head>
 <body>
 
   <!-- Header -->
   <header class="header">
-    <div class="container">
-      <h1 class="logo">Afra</h1>
+    <div class="container header-container">
+      <h1 class="logo">Afra Jesmi</h1>
       <nav>
-        <ul class="nav-links">
+        <ul class="nav-links" id="nav-links">
           <li><a href="#objective">Objective</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#certifications">Certifications</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
+        <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
       </nav>
     </div>
   </header>
@@ -31,7 +38,9 @@
   <section class="hero" id="objective">
     <div class="container">
       <h2>Hello, I'm <span>Afra Jesmi</span></h2>
-      <p class="subtitle">Software Engineering Student | Full Stack Developer | UI/UX Enthusiast | QA Tester</p>
+      <p class="subtitle">
+        Software Engineering Student | Full Stack Developer | UI/UX Enthusiast | QA Tester
+      </p>
       <p class="description">
         Motivated software engineering student with a passion for UI/UX design and full-stack development.
         Seeking an internship to apply my skills in a dynamic and innovative environment. Eager to contribute
@@ -54,7 +63,7 @@
         <div class="edu-card">
           <img src="Annotation 2025-06-22 154114.png" alt="Baduriya" />
           <h3>G.C.E. A/L</h3>
-          <p>Sulaimanuya National School , Kannattota</p>
+          <p>Sulaimanuya National School, Kannattota</p>
           <p>2019 – 2021</p>
         </div>
       </div>
@@ -69,7 +78,7 @@
         <li>Java</li>
         <li>HTML / CSS / JS</li>
         <li>PHP / MySQL</li>
-        <li>Git & GitHub</li>
+        <li>Git &amp; GitHub</li>
         <li>Responsive Design</li>
         <li>VS Code / IntelliJ / NetBeans</li>
         <li>Problem-Solving</li>
@@ -85,14 +94,35 @@
       <div class="project-card">
         <h3>Restaurant E-Commerce Website</h3>
         <p>HTML, CSS, JS, PHP, MySQL</p>
-        <p>"Modern restaurant website for browsing menus, ordering food, and managing reservations with full-stack features."</p>
+        <p>
+          Modern restaurant website for browsing menus, ordering food, and managing reservations with full-stack features.
+        </p>
       </div>
       <div class="project-card">
-        <h3> Freelancing Website</h3>
+        <h3>Freelancing Website</h3>
         <p>HTML, CSS, JS, PHP, MySQL</p>
-        <p>"A freelancing platform for connecting clients with skilled professionals, featuring profiles, job listings, and secure project management."</p>
+        <p>
+          A freelancing platform for connecting clients with skilled professionals, featuring profiles, job listings, and secure project management.
+        </p>
       </div>
       <div class="project-card">
+        <h3> Pharmacy POS System </h3>
+        <p> Vue.js , Java Script , Tailwind Css, MongoDB </p>
+        <p> A Pharmacy POS System for managing billing, inventory, and sales efficiently </p>
+      </div>
+      <div class="project-card">
+        <h3> Medical Center </h3>
+        <p>HTML, CSS, PHP, JS, Mysql</p>
+        <p> A medical center management system for handling patient records, appointments, and billing. </p>
+      </div>
+   
+    <div class="project-card">
+        <h3>E- commerce Website </h3>
+        <p>HTML, CSS, JS, PHP, MYsql</p>
+        <p>An e-commerce website for buying and selling products online</p>
+      </div>
+   
+    <div class="project-card">
         <h3>Personal Portfolio Website</h3>
         <p>HTML, CSS, JS</p>
         <p>Responsive site showcasing skills and projects.</p>
@@ -100,34 +130,24 @@
     </div>
   </section>
 
-  <!-- Certifications -->
-  <section id="certifications" class="section">
-    <div class="container">
-      <h2>Certifications</h2>
-      <ul class="cert-list">
-        <li> Certificate in Information Technology workshop - BINZO- Anuradapura (2025)</li>
-        <li> Certificate in Human Resources management workshop - BINZO- Anuradapura (2024)</li>
-      </ul>
-    </div>
-  </section>
-
-  
+ 
 
   <!-- Contact -->
   <section id="contact" class="section">
     <div class="container">
       <h2>Contact</h2>
-      <p><strong>Email:</strong> <a href="afrajesmi@gmail.com"></a>afrajesmi@gmail.com</p>
-      <p><strong>Phone:</strong> 0760402979 / 0784402979 </p>
-      <p><strong>LinkedIn:</strong> <a href="#"> https://www.linkedin.com/in/afra-jesmi</a></p>
-      <p><strong>GitHub:</strong> <a href="#"> https://github.com/afraJesmi </a></p>
-
-    
+      <p><strong>Email:</strong> <a href="mailto:afrajesmi@gmail.com">afrajesmi@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+94760402979">076 040 2979</a> / <a href="tel:+94784402979">078 440 2979</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/afra-jesmi" target="_blank" rel="noopener">linkedin.com/in/afra-jesmi</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/afraJesmi" target="_blank" rel="noopener">github.com/afraJesmi</a></p>
     </div>
   </section>
 
+  <!-- Footer -->
   <footer>
-    
+    <div class="container">
+      <p>&copy; 2025 Afra Jesmi. All rights reserved.</p>
+    </div>
   </footer>
 
 </body>
